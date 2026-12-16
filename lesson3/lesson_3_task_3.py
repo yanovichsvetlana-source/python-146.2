@@ -7,3 +7,5 @@ cost = 150
 track = "AB123456789CD"
 
 mailing = Mailing(to_address, from_address, cost, track)
+
+print(f"Отправление {mailing.track} из {mailing.from_address} в {mailing.to_address}. Стоимость {mailing.cost} рублей.")
